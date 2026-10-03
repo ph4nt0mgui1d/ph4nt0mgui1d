@@ -1,5 +1,8 @@
 ## Hi there, I am Aryan👋
-Saam, Daam, Dand, Bhed. I get your work done, no matter what!
+
+Saam, Daam, Dand, Bhed. 
+
+I get your work done, no matter what!
 <!--
 **ph4nt0mgui1d/ph4nt0mgui1d** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
